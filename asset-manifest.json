@@ -1,0 +1,27 @@
+{
+  "files": {
+    "main.css": "/EchoNews/static/css/main.86dba499.css",
+    "main.js": "/EchoNews/static/js/main.95940a48.js",
+    "static/js/478.e958e7ee.chunk.js": "/EchoNews/static/js/478.e958e7ee.chunk.js",
+    "static/css/363.727242fc.chunk.css": "/EchoNews/static/css/363.727242fc.chunk.css",
+    "static/js/363.6b57ca5a.chunk.js": "/EchoNews/static/js/363.6b57ca5a.chunk.js",
+    "static/js/192.c9ed16f9.chunk.js": "/EchoNews/static/js/192.c9ed16f9.chunk.js",
+    "static/css/569.fcf14f58.chunk.css": "/EchoNews/static/css/569.fcf14f58.chunk.css",
+    "static/js/569.2ead2afa.chunk.js": "/EchoNews/static/js/569.2ead2afa.chunk.js",
+    "static/media/img1.jpg": "/EchoNews/static/media/img1.5f78bf5222da1ffe9148.jpg",
+    "static/media/logo3.jpg": "/EchoNews/static/media/logo3.d8a1fc01ed870503cd7a.jpg",
+    "index.html": "/EchoNews/index.html",
+    "main.86dba499.css.map": "/EchoNews/static/css/main.86dba499.css.map",
+    "main.95940a48.js.map": "/EchoNews/static/js/main.95940a48.js.map",
+    "478.e958e7ee.chunk.js.map": "/EchoNews/static/js/478.e958e7ee.chunk.js.map",
+    "363.727242fc.chunk.css.map": "/EchoNews/static/css/363.727242fc.chunk.css.map",
+    "363.6b57ca5a.chunk.js.map": "/EchoNews/static/js/363.6b57ca5a.chunk.js.map",
+    "192.c9ed16f9.chunk.js.map": "/EchoNews/static/js/192.c9ed16f9.chunk.js.map",
+    "569.fcf14f58.chunk.css.map": "/EchoNews/static/css/569.fcf14f58.chunk.css.map",
+    "569.2ead2afa.chunk.js.map": "/EchoNews/static/js/569.2ead2afa.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.86dba499.css",
+    "static/js/main.95940a48.js"
+  ]
+}
